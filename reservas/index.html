@@ -269,7 +269,7 @@ window.ORIGEM=(function(){
       <li>Menores de idade somente acompanhados dos pais ou responsáveis</li>
       <li>Crianças na piscina somente com supervisão de um adulto</li>
           </ul>
-    <div class="phone">WhatsApp <span id="num">(27) 99846-1289</span><button class="copy" id="copy">Copiar</button></div>
+    <div class="phone">WhatsApp <span id="num">(27) 99293-2697</span><button class="copy" id="copy">Copiar</button></div>
   </section>
 
   <p class="foot" id="foot"></p>
@@ -287,7 +287,7 @@ window.ORIGEM=(function(){
 
 <script>
 function iniciar(DATA){
-const PHONE="5527998461289";
+const PHONE="5527992932697";
 const MONTHS=["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"];
 const WD=["dom","seg","ter","qua","qui","sex","sáb"];
 const WEEK=[548,698,848,623], WKND=[749,849,899,799], DISC2=[998,1258,1528,1198], DISC3=[1478,1878,2288,1678];
@@ -449,7 +449,7 @@ function fixPeople(){
 });
 document.getElementById("copy").onclick=async()=>{
   const btn=document.getElementById("copy");
-  try{await navigator.clipboard.writeText("27998461289");btn.textContent="Copiado"}
+  try{await navigator.clipboard.writeText("27992932697");btn.textContent="Copiado"}
   catch(_){const r=document.createRange();r.selectNodeContents(document.getElementById("num"));const s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent="Selecionado"}
   setTimeout(()=>btn.textContent="Copiar",1800);
 };

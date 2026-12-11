@@ -250,6 +250,7 @@ window.ORIGEM=(function(){
     <h2 class="tblh">Fim de semana</h2>
     <p class="tbls">Noites de sexta, sábado e domingo · mínimo de 2 diárias · valores para 2 diárias</p>
     <table><tr><td>Casal</td><td>R$ 1.498</td></tr><tr><td>Até 4 pessoas</td><td>R$ 1.698</td></tr><tr><td>Até 6 pessoas</td><td>R$ 1.798</td></tr></table>
+    <p class="tbls">3 pessoas: R$ 1.598 no fim de semana e R$ 1.198 no meio de semana (2 diárias) · 5 pessoas pagam o valor de até 6</p>
     <h2 class="tblh">Feriados 2027</h2>
     <p class="tbls">Pacotes para até 6 pessoas</p>
     <table><tr><td>Carnaval · sex 05/02 13h a ter 09/02 17h</td><td>R$ 6.500</td></tr><tr><td>Sexta-feira Santa · qui 25/03 após 17h ou sex 26/03 8h a dom 28/03 13h</td><td>R$ 2.398</td></tr><tr><td>Penha · sex 02/04 15h a seg 05/04 15h</td><td>R$ 2.398</td></tr><tr><td>Corpus Christi · qui 27/05 10h a dom 30/05 13h</td><td>R$ 2.398</td></tr></table>
@@ -289,7 +290,7 @@ function iniciar(DATA){
 const PHONE="5527998461289";
 const MONTHS=["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"];
 const WD=["dom","seg","ter","qua","qui","sex","sáb"];
-const WEEK=[548,698,848], WKND=[749,849,899], DISC2=[998,1258,1528], DISC3=[1478,1878,2288];
+const WEEK=[548,698,848,623], WKND=[749,849,899,799], DISC2=[998,1258,1528,1198], DISC3=[1478,1878,2288,1678];
 const busy=new Set(DATA.busy||[]);
 const hol=DATA.holidays||{};
 const pad=n=>String(n).padStart(2,"0");
@@ -329,7 +330,7 @@ function checkoutProblem(ci,co){
   if(ns.length<minNights(ci,co)) return "Estadias que incluem sexta, sábado ou entrada no domingo têm mínimo de 2 diárias.";
   return null;
 }
-function tier(){const t=Math.min(st.a+st.c+st.k,6);return t<=2?0:t<=4?1:2}
+function tier(){const t=Math.min(st.a+st.c+st.k,6);return t<=2?0:t===3?3:t<=4?1:2}
 function extraFee(){
   const over=Math.max(0,st.a+st.c+st.k-6), kidsFree=Math.min(over,st.c,2);
   return (over-kidsFree)*150;

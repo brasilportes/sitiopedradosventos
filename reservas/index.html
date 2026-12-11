@@ -215,11 +215,11 @@ window.ORIGEM=(function(){
   <section class="card ppl" aria-label="Quantas pessoas">
     <div class="pc"><span>Adultos</span>
       <div class="step"><button id="a-menos" aria-label="Menos um adulto">−</button><output id="a">2</output><button id="a-mais" aria-label="Mais um adulto">+</button></div></div>
-    <div class="pc"><span>Crianças até 6</span>
-      <div class="step"><button id="c-menos" aria-label="Menos uma criança até 6 anos">−</button><output id="c">0</output><button id="c-mais" aria-label="Mais uma criança até 6 anos">+</button></div></div>
-    <div class="pc"><span>Acima de 6</span>
-      <div class="step"><button id="k-menos" aria-label="Menos uma criança acima de 6 anos">−</button><output id="k">0</output><button id="k-mais" aria-label="Mais uma criança acima de 6 anos">+</button></div></div>
-    <p class="pnote">1 criança até 6 anos não paga, dormindo na suíte com os pais</p>
+    <div class="pc"><span>Crianças até 12</span>
+      <div class="step"><button id="c-menos" aria-label="Menos uma criança até 12 anos">−</button><output id="c">0</output><button id="c-mais" aria-label="Mais uma criança até 12 anos">+</button></div></div>
+    <div class="pc"><span>Acima de 12</span>
+      <div class="step"><button id="k-menos" aria-label="Menos uma pessoa acima de 12 anos">−</button><output id="k">0</output><button id="k-mais" aria-label="Mais uma pessoa acima de 12 anos">+</button></div></div>
+    <p class="pnote">Conforto para até 6 pessoas · até 8 com colchão extra</p>
   </section>
 
   <section class="card cal" aria-labelledby="mtitle">
@@ -242,6 +242,7 @@ window.ORIGEM=(function(){
     <p class="label" id="l-tab">Valores e regras</p>
     <h2 class="tblh">Meio de semana</h2>
     <p class="tbls">Noites de segunda, terça e quarta · 2 ou 3 diárias com desconto</p>
+    <p class="tbls"><b>Promoção de meio de semana:</b> de segunda às 10h até quarta às 17h · casal R$ 998 · casal com até 2 crianças R$ 1.198 · quer ficar até quinta às 12h? Mais R$ 300</p>
     <div class="tw"><table class="t3"><tr><th></th><th>1 diária</th><th>2 diárias</th><th>3 diárias</th></tr>
     <tr><td>Até 2 pessoas</td><td>R$ 548</td><td>R$ 998</td><td>R$ 1.478</td></tr>
     <tr><td>Até 4 pessoas</td><td>R$ 698</td><td>R$ 1.258</td><td>R$ 1.878</td></tr>
@@ -249,16 +250,24 @@ window.ORIGEM=(function(){
     <h2 class="tblh">Fim de semana</h2>
     <p class="tbls">Noites de sexta, sábado e domingo · mínimo de 2 diárias · valores para 2 diárias</p>
     <table><tr><td>Casal</td><td>R$ 1.498</td></tr><tr><td>Até 4 pessoas</td><td>R$ 1.698</td></tr><tr><td>Até 6 pessoas</td><td>R$ 1.798</td></tr></table>
+    <h2 class="tblh">Feriados 2027</h2>
+    <p class="tbls">Pacotes para até 6 pessoas</p>
+    <table><tr><td>Carnaval · sex 05/02 13h a ter 09/02 17h</td><td>R$ 6.500</td></tr><tr><td>Sexta-feira Santa · qui 25/03 após 17h ou sex 26/03 8h a dom 28/03 13h</td><td>R$ 2.398</td></tr><tr><td>Penha · sex 02/04 15h a seg 05/04 15h</td><td>R$ 2.398</td></tr><tr><td>Corpus Christi · qui 27/05 10h a dom 30/05 13h</td><td>R$ 2.398</td></tr></table>
+    <p class="tbls">Outros feriados: valor sob consulta</p>
     <ul class="rules">
-      <li>Entrada a partir das 16h · saída até 12h</li>
+      <li>Entrada a partir das 15h · saída até 13h</li>
+      <li>Fim de semana: sexta a partir das 15h até domingo às 13h · mínimo de 2 diárias</li>
+      <li>Quinta-feira à tarde a casa fica em manutenção e higienização (exceto feriados)</li>
       <li>Entrada no domingo: mínimo de 2 diárias, quando o sábado anterior estiver livre; a noite de domingo tem valor de fim de semana</li>
       <li>Desconto de meio de semana não vale para noites de fim de semana</li>
-      <li>1 criança até 6 anos não paga, dormindo na suíte com os pais; demais crianças contam como pessoa</li>
-      <li>Máximo de 6 pessoas, incluindo crianças · 2 quartos com ar-condicionado</li>
+      <li>Conforto para até 6 pessoas, adultos ou crianças · 2 quartos com ar-condicionado</li>
+      <li>Até 8 pessoas com colchão extra: até 2 crianças de até 12 anos além das 6 não pagam; adulto além de 6 paga R$ 150 por estadia</li>
+      <li>Pet: 1 de médio porte ou 2 pequenos sem custo · 2 grandes, R$ 100 por estadia</li>
+      <li>Reserva com entrada de 30% · restante até a véspera da hospedagem</li>
+      <li>Cancelamento: com mais de 30 dias, remarcação sem custo ou devolução do valor pago; de 30 a 15 dias, o valor vira crédito para outra data (válido por 6 meses); com menos de 15 dias, remarcamos para outra data disponível; não comparecimento sem aviso, o valor pago não é devolvido</li>
       <li>Menores de idade somente acompanhados dos pais ou responsáveis</li>
       <li>Crianças na piscina somente com supervisão de um adulto</li>
-      <li>Feriados e feriados prolongados: valor sob consulta</li>
-    </ul>
+          </ul>
     <div class="phone">WhatsApp <span id="num">(27) 99846-1289</span><button class="copy" id="copy">Copiar</button></div>
   </section>
 
@@ -297,12 +306,14 @@ const maxM=new Date(ey,em-1,1);
 const lastDay=new Date(ey,em,0);
 const st={a:2,c:0,k:0,ci:null,co:null,view:new Date(minM)};
 
+const thuBlocked=d=>d.getDay()===4&&!hol[iso(d)]&&!hol[iso(add(d,1))];
 const free=d=>!busy.has(iso(d))&&iso(d)>=today&&d<=lastDay;
 function canCheckIn(d){
   const w=d.getDay();
   if(!free(d)) return false;
   if(w===0) return free(add(d,1)) && !busy.has(iso(add(d,-1)));
   if(w===5||w===6) return free(add(d,1)) && add(d,1).getDay()!==4;
+  if(thuBlocked(d)) return false;
   return true;
 }
 function nightsOf(ci,co){const r=[];for(let d=new Date(ci);d<co;d=add(d,1)) r.push(new Date(d));return r}
@@ -314,17 +325,32 @@ function checkoutProblem(ci,co){
   if(co<=ci) return "A saída precisa ser depois da entrada.";
   const ns=nightsOf(ci,co);
   if(ns.some(n=>!free(n))) return "Há dias ocupados nesse período. Escolha uma saída antes da próxima reserva.";
+  if(ns.some(thuBlocked)) return "Quinta à tarde a casa fica em manutenção. A saída pode ser até quinta às 12h.";
   if(ns.length<minNights(ci,co)) return "Estadias que incluem sexta, sábado ou entrada no domingo têm mínimo de 2 diárias.";
   return null;
 }
-function tier(){const t=st.a+st.k+Math.max(0,st.c-1);return t<=2?0:t<=4?1:2}
+function tier(){const t=Math.min(st.a+st.c+st.k,6);return t<=2?0:t<=4?1:2}
+function extraFee(){
+  const over=Math.max(0,st.a+st.c+st.k-6), kidsFree=Math.min(over,st.c,2);
+  return (over-kidsFree)*150;
+}
 function quote(ci,co){
   const ns=nightsOf(ci,co), t=tier(); let wk=0, we=0;
   for(const n of ns){const w=n.getDay(); if(w===5||w===6||w===0) we++; else wk++}
-  const full=we*WKND[t]+wk*WEEK[t];
+  let full=we*WKND[t]+wk*WEEK[t];
   const wkPrice=wk===2?DISC2[t]:wk===3?DISC3[t]:wk*WEEK[t];
-  const total=we*WKND[t]+wkPrice;
-  return {total,full,wk,we,n:ns.length};
+  let total=we*WKND[t]+wkPrice;
+  const casal=st.a+st.k===2&&st.c<=2;
+  const promo=ci.getDay()===1&&we===0&&(ns.length===2||ns.length===3)&&casal;
+  const ext=promo&&ns.length===3;
+  if(promo) total=(st.c?1198:998)+(ext?300:0);
+  const fee=extraFee(); total+=fee; full+=fee;
+  return {total,full,wk,we,n:ns.length,promo,ext,fee};
+}
+function horas(ci,co,q){
+  const ent=q&&q.promo?"10h":"15h";
+  const sai=q&&q.promo?(q.ext?"12h":"17h"):(co&&co.getDay()===4?"12h":"13h");
+  return [ent,sai];
 }
 function holidayIn(ci,co){
   for(let d=new Date(ci);d<co;d=add(d,1)){const h=hol[iso(d)]||hol[iso(add(d,1))];if(h) return h}
@@ -374,14 +400,15 @@ grid.addEventListener("click",e=>{
   if(canCheckIn(d)){st.ci=d;st.co=null;setHint("Agora toque no dia de saída.");}
   else{
     const w=d.getDay();
-    setHint(w===0?"Entrada no domingo só com 2 diárias e com o sábado anterior livre."
+    setHint(w===4?"Quinta à tarde a casa fica em manutenção, por isso não há entrada na quinta (exceto feriados)."
+      :w===0?"Entrada no domingo só com 2 diárias e com o sábado anterior livre."
       :"Esse dia não tem 2 diárias livres em sequência. Escolha outra entrada ou fale com a gente.",true);
   }
   render();
 });
 function renderSum(){
   const when=document.getElementById("when"), pr=document.getElementById("price");
-  const tot=st.a+st.c+st.k, kids=[]; if(st.c) kids.push(st.c+" criança"+(st.c>1?"s":"")+" até 6 anos"); if(st.k) kids.push(st.k+" criança"+(st.k>1?"s":"")+" acima de 6 anos");
+  const tot=st.a+st.c+st.k, kids=[]; if(st.c) kids.push(st.c+" criança"+(st.c>1?"s":"")+" até 12 anos"); if(st.k) kids.push(st.k+" pessoa"+(st.k>1?"s":"")+" acima de 12 anos");
   const ppl=st.a+" adulto"+(st.a>1?"s":"")+(kids.length?" e "+kids.join(" e "):"");
   const short=tot+" pessoa"+(tot>1?"s":"");
   const dm=d=>pad(d.getDate())+"/"+pad(d.getMonth()+1);
@@ -389,12 +416,12 @@ function renderSum(){
   if(!(st.ci&&st.co)){
     pr.className="price soft";
     pr.textContent=st.ci?"Escolha a saída":"Escolha entrada e saída";
-    when.textContent=st.ci?"Entrada "+fmt(st.ci)+" às 16h · "+short:"Toque nos dias no calendário · "+short;
+    when.textContent=st.ci?"Entrada "+fmt(st.ci)+" a partir das "+(st.ci.getDay()===1&&st.a+st.k===2&&st.c<=2?"10h":"15h")+" · "+short:"Toque nos dias no calendário · "+short;
     msg="Olá! Vim pelo calendário do Sítio Pedra dos Ventos"+(window.ORIGEM?" (pelo "+window.ORIGEM+")":"")+" e gostaria de saber sobre disponibilidade e valores.";
     document.getElementById("walabel").textContent="Consultar disponibilidade";
   }else{
     const q=quote(st.ci,st.co), h=holidayIn(st.ci,st.co);
-    const dates=fmt(st.ci)+" (16h) a "+fmt(st.co)+" (12h)";
+    const hh=horas(st.ci,st.co,q), dates=fmt(st.ci)+" ("+hh[0]+") a "+fmt(st.co)+" ("+hh[1]+")";
     const nn=q.n+" diária"+(q.n>1?"s":"");
     when.textContent=nn+" · "+dm(st.ci)+" a "+dm(st.co)+" · "+short;
     pr.className="price";
@@ -402,7 +429,7 @@ function renderSum(){
     else{pr.innerHTML=(q.full>q.total?'<s class="old">'+brl(q.full)+'</s> ':'')+brl(q.total)}
     msg="Olá! Vim pelo calendário do Sítio Pedra dos Ventos"+(window.ORIGEM?" (pelo "+window.ORIGEM+")":"")+" e gostaria de consultar a disponibilidade:\n"
       +"📅 "+dates+" ("+nn+")\n👥 "+ppl+"\n"
-      +(h?"💰 Gostaria de saber o valor (feriado)":"💰 Valor: "+brl(q.total)+(q.full>q.total?" (com desconto de meio de semana)":""))
+      +(h?"💰 Gostaria de saber o valor (feriado)":"💰 Valor: "+brl(q.total)+(q.promo?(q.ext?" (promoção de meio de semana com extensão até quinta 12h)":" (promoção de meio de semana)"):q.full>q.total?" (com desconto de meio de semana)":"")+(q.fee?" · inclui "+brl(q.fee)+" de adulto extra":""))
       +"\nAinda está disponível?";
     document.getElementById("walabel").textContent="Consultar disponibilidade";
   }
@@ -414,7 +441,7 @@ function fixPeople(){
   const tot=st.a+st.c+st.k;
   ["a","c","k"].forEach(x=>document.getElementById(x).textContent=st[x]);
   document.getElementById("a-menos").disabled=st.a<=1; document.getElementById("c-menos").disabled=st.c<=0; document.getElementById("k-menos").disabled=st.k<=0;
-  ["a-mais","c-mais","k-mais"].forEach(x=>document.getElementById(x).disabled=tot>=6);
+  ["a-mais","c-mais","k-mais"].forEach(x=>document.getElementById(x).disabled=tot>=8);
 }
 [["a-menos","a",-1],["a-mais","a",1],["c-menos","c",-1],["c-mais","c",1],["k-menos","k",-1],["k-mais","k",1]].forEach(([id,k,dl])=>{
   document.getElementById(id).onclick=()=>{st[k]+=dl;fixPeople();renderSum()};
